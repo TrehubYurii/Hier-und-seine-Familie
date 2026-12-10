@@ -10,11 +10,13 @@
 
 ## Завантажити
 
+Усі три варіанти також зібрано на сторінці [релізу v1.0](https://github.com/TrehubYurii/Hier-und-seine-Familie/releases/tag/v1.0) і в теці [`pdf/`](pdf/).
+
 | Варіант | Файл | Сторінок | Розмір | Ілюстрацій | Інтерактивний словник |
 | --- | --- | --- | --- | --- | --- |
-| **LT** — легкий | [LT.pdf](pdf/A1_Hier_und_seine_Familie_-_Tut_i_yoho_rodyna_-_LT.pdf) | 610 | ≈ 9 МБ | 7 | ні |
-| **MID** — ілюстрований | [MID.pdf](pdf/A1_Hier_und_seine_Familie_-_Tut_i_yoho_rodyna_-_MID.pdf) | 632 | ≈ 21 МБ | 55 | ні |
-| **EXT** — інтерактивний | [EXT.pdf](pdf/A1_Hier_und_seine_Familie_-_Tut_i_yoho_rodyna_-_EXT.pdf) | 632 | ≈ 27 МБ | 55 | так |
+| **LT** — легкий | [LT.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/releases/download/v1.0/A1_Hier.und.seine.Familie.-.Tut.i.yoho.rodyna.-.LT.pdf) | 610 | ≈ 9 МБ | 7 | ні |
+| **MID** — ілюстрований | [MID.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/releases/download/v1.0/A1_Hier.und.seine.Familie.-.Tut.i.yoho.rodyna.-.MID.pdf) | 632 | ≈ 21 МБ | 55 | ні |
+| **EXT** — інтерактивний | [EXT.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/releases/download/v1.0/A1_Hier.und.seine.Familie.-.Tut.i.yoho.rodyna.-.EXT.pdf) | 632 | ≈ 27 МБ | 55 | так |
 
 - **LT** має сім повносторінкових ілюстрацій: обкладинку, титул, заставки чотирьох частин і післямову. Найкраще підходить для телефона, повільного інтернету та друку.
 - **MID** містить ще 48 акварельних малюнків до ключових епізодів, кожен поруч зі своєю сценою.

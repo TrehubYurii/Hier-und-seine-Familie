@@ -6,6 +6,8 @@
 
 - Варіант 1: https://suno.com/song/1e0987c3-aedd-4e42-9361-c0af18d0362e
 - Варіант 2: https://suno.com/song/5cfabf00-d9bb-4e6d-bf6b-f49f07f0addb
+- Treblo, варіант 1: https://treblo.com/song/bd0c10c5-75b7-4e68-b53c-273b9b52ff5c
+- Treblo, варіант 2: https://treblo.com/song/2029d527-2ca6-436a-b32f-125087d4b05e
 
 **Style:** playful acoustic folk-pop, ukulele, hand claps, whistling, male and female duet, clear slow German diction, cheerful, sing-along chorus
 

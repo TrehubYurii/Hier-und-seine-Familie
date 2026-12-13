@@ -10,18 +10,24 @@
 
 ## Завантажити
 
-Усі чотири варіанти також зібрано на сторінці [релізу v1.0](https://github.com/TrehubYurii/Hier-und-seine-Familie/releases/tag/v1.0) і в теці [`pdf/`](pdf/).
+**Поточна версія — v2.0** (14.12.2026): виправлено «дивні» місця сюжету й додано варіант EXT2 для озвучування. Що змінилося — у [CHANGELOG_v2.0.md](CHANGELOG_v2.0.md). Файли лежать у теці [`pdf/`](pdf/).
 
 | Варіант | Файл | Сторінок | Розмір | Ілюстрацій | Інтерактивний словник |
 | --- | --- | --- | --- | --- | --- |
-| **LT** — легкий | [LT.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/releases/download/v1.0/A1_Hier.und.seine.Familie.-.Tut.i.yoho.rodyna.-.LT.pdf) | 610 | ≈ 9 МБ | 7 | ні |
-| **MID** — ілюстрований | [MID.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/releases/download/v1.0/A1_Hier.und.seine.Familie.-.Tut.i.yoho.rodyna.-.MID.pdf) | 632 | ≈ 21 МБ | 55 | ні |
-| **EXT** — інтерактивний | [EXT.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/releases/download/v1.0/A1_Hier.und.seine.Familie.-.Tut.i.yoho.rodyna.-.EXT.pdf) | 632 | ≈ 27 МБ | 55 | так |
-| **DE** — лише німецький текст | [DE.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/releases/download/v1.0/A1_Hier.und.seine.Familie.-.Tut.i.yoho.rodyna.-.DE.pdf) | 340 | ≈ 19 МБ | 50 | ні |
+| **LT** — легкий | [LT.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/raw/main/pdf/A1_Hier_und_seine_Familie_-_Tut_i_yoho_rodyna_-_LT.pdf) | 610 | ≈ 8 МБ | 7 | ні |
+| **MID** — ілюстрований | [MID.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/raw/main/pdf/A1_Hier_und_seine_Familie_-_Tut_i_yoho_rodyna_-_MID.pdf) | 632 | ≈ 21 МБ | 55 | ні |
+| **EXT** — інтерактивний | [EXT.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/raw/main/pdf/A1_Hier_und_seine_Familie_-_Tut_i_yoho_rodyna_-_EXT.pdf) | 632 | ≈ 27 МБ | 55 | так |
+| **DE** — лише німецький текст | [DE.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/raw/main/pdf/A1_Hier_und_seine_Familie_-_Tut_i_yoho_rodyna_-_DE.pdf) | 340 | ≈ 19 МБ | 50 | ні |
+| **EXT2** — з ролями для озвучування | [EXT2.pdf](https://github.com/TrehubYurii/Hier-und-seine-Familie/raw/main/pdf/A1_Hier_und_seine_Familie_-_Tut_i_yoho_rodyna_-_EXT2.pdf) | 782 | ≈ 33 МБ | 55 | так |
+
+Сценарій для озвучування різними голосами: [`data/A1_Hier_Sprecher_Skript_EXT2.csv`](data/A1_Hier_Sprecher_Skript_EXT2.csv) (8819 реплік: глава, абзац, мовець німецькою й українською, текст обома мовами).
+
+**Попередня версія v1.0** лишається доступною: [реліз v1.0](https://github.com/TrehubYurii/Hier-und-seine-Familie/releases/tag/v1.0) і тека [`pdf/v1.0/`](pdf/v1.0/). Тексти глав версії v1.0 — за тегом [`v1.0`](https://github.com/TrehubYurii/Hier-und-seine-Familie/tree/v1.0/text).
 
 - **LT** має сім повносторінкових ілюстрацій: обкладинку, титул, заставки чотирьох частин і післямову. Найкраще підходить для телефона, повільного інтернету та друку.
 - **MID** містить ще 48 акварельних малюнків до ключових епізодів, кожен поруч зі своєю сценою.
 - **EXT** має ту саму розбивку на сторінки, що й MID, а також інтерактивний словник. Підказка зі словниковою статтею з'являється при наведенні на слово. Потрійне клацання відкриває рядок у загальному словнику, а кнопка «Назад до тексту» повертає на попередню сторінку. Найкраще працює в Adobe Acrobat і Acrobat Reader (може знадобитися дозволити JavaScript). В інших програмах EXT відкривається як звичайна ілюстрована книга.
+- **EXT2** — як EXT, але біля кожної репліки на полях стоїть ім'я того, хто говорить (німецькою й українською), а репліки й авторський текст розділено на окремі рядки для озвучування різними голосами (окремий голос «Автор»). Під ілюстраціями підписано, хто на них, а наприкінці книги є розділ «Персонажі» з описами й зображеннями.
 - **DE** — книжка лише з німецьким текстом історій, без перекладу, приміток і словників: 27 глав і фінал звичайним книжковим текстом, власні німецькі обкладинка, титул, вихідні дані, зміст «Inhalt» і заставки частин, 44 ілюстрації до епізодів. Для читання німецькою після того, як ви пройшли двомовну книгу.
 
 ## Пісні
